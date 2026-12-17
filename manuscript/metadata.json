@@ -1,0 +1,15 @@
+{
+  "id": "h3958-negcoef",
+  "revision": 2,
+  "problem_ids": ["h3958-negcoef"],
+  "topic": "Hanna's infinitude conjectures in OEIS A395835–A395838",
+  "title": "Hanna's four infinitude conjectures on first negative coefficients",
+  "creators": [
+    {"affiliation": "ChronoAI Pte Ltd, Singapore", "name": "Haobo Ma"},
+    {"affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore", "name": "Wenlin Zhang"}
+  ],
+  "abstract": "We prove the infinitude conjectures of Paul D. Hanna in the COMMENTS fields of OEIS A395835–A395838 (revisions 48, 23, 9 and 13). Each of the four sequences defined from the first negative coefficient has a term at every parameter n ≥ 2. The underlying algebraic series has infinitely many positive and infinitely many negative coefficients. We prove liminf M_n log(n)/n² ≥ 1/2 for the first negative index M_n and limsup a_n^(1/M_n) ≤ 4 for the corresponding magnitude a_n, giving one side of Hanna's growth conjecture.",
+  "summary": "The Lean declarations A395835.result, A395836.result836 and A395837.result837 establish the first three infinite domains, and A395838.result838 establishes the infinite domain of the forward differences. The written proofs give infinitely many coefficients of both signs, the exact coefficient formula and Catalan boundary, a quantitative lower bound for the first negative index and an upper root-growth estimate.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S3/Analytic/AlgebraicSeries/HannaA3958Infinitude.lean"
+}

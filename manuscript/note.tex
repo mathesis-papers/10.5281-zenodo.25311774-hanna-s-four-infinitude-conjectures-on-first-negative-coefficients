@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Hanna's four infinitude conjectures on first negative coefficients},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Sign changes of algebraic power series; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Hanna's four infinitude conjectures on first negative coefficients}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small and ChronoAI Pte Ltd, Singapore}
+\date{16 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Using analytic continuation and Pringsheim's theorem, we prove the infinitude conjectures of Paul D. Hanna in the COMMENTS fields of
+OEIS A395835--A395838 (revisions 48, 23, 9 and 13) \cite{a835,a836,a837,a838}: each of the four sequences
+defined from the first negative coefficient has a term at every parameter
+\(n\ge 2\). In fact, for each such \(n\) the underlying algebraic series has
+infinitely many positive and infinitely many negative coefficients. Its branch
+at the origin continues analytically along the positive real axis, so
+Pringsheim's theorem rules out either eventual sign. We also prove that
+\(\liminf_{n\to\infty}M_n\log n/n^2\ge 1/2\), where \(M_n\) is the first
+negative index, and that the upper limit of the \(M_n\)-th root of the
+first negative coefficient's magnitude is at most \(4\), giving one side
+of Hanna's growth conjecture.
+\end{abstract}
+
+\section{The first negative coefficient}
+For an integer \(n\ge2\), let \(F_n(x)\) be the formal series specified by
+Hanna's defining equation \cite[NAME]{a835},
+\begin{equation}\label{eq:F}
+ F_n=1+xF_n^2-x^nF_n^{2n}.
+\end{equation}
+Here \([x^m]F_n\) denotes the coefficient of \(x^m\). The constant term is
+\(1\), and for \(m\ge1\) the right side's coefficient of degree \(m\)
+involves only coefficients of degrees below \(m\). This gives existence and
+uniqueness in \(\mathbb Z[[x]]\) by recursion. Hanna's definition of \(M_n\),
+the first \(m\) for which \([x^m]F_n<0\), includes a stopping rule: if no
+such index exists at a parameter, the sequence of first negative indices
+terminates there. Thus its infinitude requires existence at every parameter.
+Markl and Remm's criterion for a negative coefficient of the inverse of an
+entire function \cite[Theorem~2.8]{mr} uses a related analytic obstruction.
+For Hanna's series the function to be inverted is rational and has poles.
+We establish continuation directly on the positive axis and obtain recurring
+signs, together with quantitative estimates from the reversion formula.
+
+\begin{theorem}\label{thm:main}
+For each integer \(n\ge2\), the series \(F_n\) has infinitely many positive
+and infinitely many negative coefficients. In particular, \(M_n\) exists.
+\end{theorem}
+\begin{proof}
+Fix \(n\), and write \(F=F_n\). The derivative with respect to \(y\) of
+\(y-1-xy^2+x^ny^{2n}\) at \((x,y)=(0,1)\) is \(1\). The analytic
+implicit function theorem gives a holomorphic solution near zero; its Taylor
+series equals \(F\) by the same coefficient recursion. Thus the radius of
+convergence \(R\) is positive. A polynomial solution of degree \(d\ge0\)
+would have \(\deg(x^nF^{2n})=n(2d+1)>2d+1=\deg(xF^2)\), so the highest
+degree on the right side of \eqref{eq:F} could not cancel or equal \(d\).
+There are therefore infinitely many nonzero integer coefficients, which implies
+\(R\le1\) by the root formula for the radius of convergence.
+
+Set \(P(t)=1+t-t^n\). The change of variable \(t=xF(x)^2\) gives
+\(F(x)=P(t)\) and \(x=\phi(t)\), where
+\begin{equation}\label{eq:inverse}
+ \phi(t)=\frac{t}{P(t)^2},\qquad
+ \phi'(t)=\frac{1-t+(2n-1)t^n}{P(t)^3}.
+\end{equation}
+Let \(\rho\) be the first positive zero of \(P\). It exists because
+\(P\) is positive on \([0,1]\) and tends to \(-\infty\) as \(t\to\infty\).
+The numerator of \(\phi'\) is positive on \([0,1]\): either \(1-t>0\)
+or \(t=1\) and the last term is positive. For \(t>1\), use \(t^n\ge t\)
+to bound it below by \(1+(2n-2)t\). Hence \(\phi\) is strictly
+increasing on \([0,\rho)\), from \(0\) to \(+\infty\). Its real inverse
+therefore exists on \([0,\infty)\) and is holomorphic locally about every
+point of that interval by the complex inverse function theorem. The local
+inverses agree on overlaps along the interval by uniqueness on real inputs.
+Near zero this inverse is \(xF(x)^2\), so composing it with \(P\) gives an
+analytic continuation of \(F\) along the interval. In particular \(F\)
+extends through \(x=R\), agreeing with its original sum on the real interval
+to the left of \(R\) by analytic uniqueness.
+
+If the coefficients were eventually nonnegative or eventually nonpositive, we
+could remove a finite Taylor polynomial and, in the second case, change the
+sign to obtain a series with nonnegative coefficients. These operations do
+not change \(R\), which is finite and positive, or prevent extension through
+\(R\). Pringsheim's theorem \cite[Theorem~IV.6, p.~240]{fs} instead forces a
+singularity at \(R\). This rules out both eventual signs.
+\end{proof}
+
+\begin{corollary}\label{cor:oeis}
+Each of Hanna's four sequences has domain \(\{2,3,\ldots\}\). The first
+three readouts and the forward difference at parameter \(n\) are
+\[
+ M_n,\qquad -[x^{M_n}]F_n,\qquad [x^{M_n-1}]F_n,\qquad M_{n+1}-M_n.
+\]
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:main} gives a negative coefficient at every parameter, so the
+least such index exists and the stopping rule never applies. Since
+\([x^0]F_n=1\), the predecessor index is nonnegative. The fourth value is
+defined because existence holds also at \(n+1\). These are the first three
+readouts and the difference convention in A395835, FORMULA (1)--(3).
+The A395838 table instead starts with \(M_2=3\) and places the difference
+\(M_{n+1}-M_n\) at table index \(n+1\) \cite[LINKS, first rows]{a838}.
+In particular, its first two displayed values are \(3\) and \(2\), since
+\(M_3=5\) \cite[LINKS, first rows]{a835}. The initial term and the index
+shift do not affect infinitude.
+\end{proof}
+
+\section{Reversion and the Catalan limit}
+Let \(T\) be the formal inverse at zero of \(\phi\) in \eqref{eq:inverse}.
+Then \(F_n=P(T)\), so \(T=xF_n^2\) proves Hanna's reversion formula
+\(F_n=\sqrt{T/x}\) with constant term \(1\) \cite[FORMULA (4)]{a835}.
+Equivalently, for every \(m\ge0\),
+\begin{equation}\label{eq:coeff}
+ [x^m]F_n=\frac{1}{2m+1}[t^m](1+t-t^n)^{2m+1}.
+\end{equation}
+For \(m>0\), Lagrange inversion \cite[Appendix~A.6, p.~732]{fs} applied to
+\(T=xP(T)^2\) gives
+\[
+ [x^m]P(T)=\frac{1}{m}[t^{m-1}]P'(t)P(t)^{2m}.
+\]
+Taking the derivative of \(P^{2m+1}\) gives \eqref{eq:coeff}; for \(m=0\)
+both sides are \(1\).
+
+Write \(C(x)=\sum_{m\ge0}C_m x^m\) for the Catalan series, specified by
+\(C=1+xC^2\) with \(C_m=\binom{2m}{m}/(m+1)\) \cite{cat}. For \(m<n\),
+\eqref{eq:coeff} equals \(\binom{2m+1}{m}/(2m+1)=C_m\). At \(m=n\)
+choosing a single factor \(-t^n\) subtracts exactly \(1\) after division,
+and no term can use two such factors. Thus \([x^n]F_n=C_n-1>0\) and
+\(M_n\ge n+1\). This proves the coefficientwise Catalan limit in A395835
+and A395836 (respectively FORMULA (5) and (3)).
+
+\section{The first negative index and its coefficient}
+The coefficient formula also gives a lower bound on the first negative
+index and a one-sided estimate for the conjectural limit in A395836,
+FORMULA (4).
+
+\begin{proposition}\label{prop:bounds}
+For every integer \(n\ge2\),
+\[
+ M_n>\frac{n^2-1}{2\log n}-n,
+ \qquad
+ \liminf_{n\to\infty}\frac{M_n\log n}{n^2}\ge\frac12.
+\]
+If \(a_n=-[x^{M_n}]F_n>0\), then
+\[
+ \limsup_{n\to\infty}a_n^{1/M_n}\le4.
+\]
+\end{proposition}
+\begin{proof}
+All coefficients up to degree \(n\) are positive by the Catalan comparison.
+For \(m\ge n\), expand \eqref{eq:coeff} according to the number \(j\)
+of factors \(-t^n\). Dividing by \(C_m>0\) gives
+\[
+ \frac{[x^m]F_n}{C_m}=\sum_{j=0}^{\lfloor m/n\rfloor}(-1)^j b_j,
+ \qquad
+ b_j=\frac{m!\,(m+1)!}{j!\,(m-nj)!\,(m+1+(n-1)j)!}.
+\]
+In particular \(b_0=1\), and for \(0\le j<\lfloor m/n\rfloor\),
+\[
+ \frac{b_{j+1}}{b_j}=\frac{1}{j+1}
+ \frac{\prod_{i=0}^{n-1}(m-nj-i)}
+ {\prod_{i=2}^{n}(m+(n-1)j+i)}\le\frac{b_1}{j+1}.
+\]
+Consequently \(b_1<1\) ensures strict positivity of the alternating sum,
+by pairing successive even and odd terms, with the first pair strictly
+positive. Also,
+\[
+ b_1=m\prod_{i=1}^{n-1}\left(1-\frac{2i+1}{m+i+1}\right)
+ \le m\exp\left(-\frac{n^2-1}{m+n}\right).
+\]
+If \(m\le (n^2-1)/(2\log n)-n\), the last bound is at most \(m/n^2<1\).
+The same positivity conclusion holds for \(m<n\) by the Catalan formula.
+This proves the bound on \(M_n\), including the cases where its right
+side is below \(n\). Multiplying by \(\log n/n^2\) and taking the lower
+limit proves the second assertion.
+
+For the root estimate, fix \(0<r<1\). On the circle \(|t|=r\),
+\(|1+t-t^n|\le 1+r+r^n\). Cauchy's coefficient estimate in
+\eqref{eq:coeff}, with \(m=M_n\), gives
+\[
+ a_n^{1/M_n}\le
+ \frac{(1+r+r^n)^{2+1/M_n}}{r\,(2M_n+1)^{1/M_n}}.
+\]
+Since \(M_n\ge n+1\), taking the upper limit gives at most
+\((1+r)^2/r\). Letting \(r\) increase to \(1\) gives the claimed \(4\).
+\end{proof}
+
+The matching lower bound for the root limit in A395836 and the occurrence
+of every integer greater than one among the first differences in A395838
+(COMMENTS) remain open in this argument.
+
+\paragraph{Proof coverage.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S3/Analytic/AlgebraicSeries/HannaA3958Infinitude.lean}{Lean declarations}
+\nolinkurl{A395835.result}, \nolinkurl{A395836.result836},
+\nolinkurl{A395837.result837} and \nolinkurl{A395838.result838} prove the
+four infinite-domain assertions of Corollary~\ref{cor:oeis}.
+The proofs here also give infinitely many coefficients of each sign, the
+coefficient formula, the sharp degree of first disagreement with the
+Catalan series, and Proposition~\ref{prop:bounds}.
+
+\begin{thebibliography}{9}
+\bibitem{a835} P. D. Hanna, \emph{OEIS A395835}, first negative coefficient
+index (2026), revision 48. \url{https://oeis.org/A395835}.
+\bibitem{a836} P. D. Hanna, \emph{OEIS A395836}, magnitude of the first
+negative coefficient (2026), revision 23. \url{https://oeis.org/A395836}.
+\bibitem{a837} P. D. Hanna, \emph{OEIS A395837}, coefficient preceding the
+first negative coefficient (2026), revision 9. \url{https://oeis.org/A395837}.
+\bibitem{a838} P. D. Hanna, \emph{OEIS A395838}, first differences of A395835
+(2026), revision 13. \url{https://oeis.org/A395838}.
+\bibitem{fs} P. Flajolet and R. Sedgewick, \emph{Analytic Combinatorics},
+Cambridge University Press, 2009. \url{https://ac.cs.princeton.edu/home/AC.pdf}.
+\bibitem{mr} M. Markl and E. Remm, \emph{Operads for n-ary algebras -- calculations
+and conjectures} (2011), arXiv:1103.3956v1, Theorem 2.8.
+\url{https://arxiv.org/abs/1103.3956v1}.
+\bibitem{cat} The OEIS Foundation, \emph{OEIS A000108}, Catalan numbers.
+\url{https://oeis.org/A000108}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

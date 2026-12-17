@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:h3958-negcoef:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S3/Analytic/AlgebraicSeries/HannaA3958Infinitude.lean"
+      },
+      "lineage": "collected:h3958-negcoef:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "h3958-negcoef",
+      "scope": "in_scope",
+      "statement": "For each integer \\(n\\ge2\\), the series \\(F_n\\) has infinitely many positive\nand infinitely many negative coefficients. In particular, \\(M_n\\) exists.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hanna's four infinitude conjectures on first negative coefficients",
+      "toolchain": null,
+      "version": 2,
+      "work": "h3958-negcoef"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:h3958-negcoef:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S3/Analytic/AlgebraicSeries/HannaA3958Infinitude.lean"
+      },
+      "lineage": "collected:h3958-negcoef:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "h3958-negcoef",
+      "scope": "in_scope",
+      "statement": "Each of Hanna's four sequences has domain \\(\\{2,3,\\ldots\\}\\). The first\nthree readouts and the forward difference at parameter \\(n\\) are\n\\[\n M_n,\\qquad -[x^{M_n}]F_n,\\qquad [x^{M_n-1}]F_n,\\qquad M_{n+1}-M_n.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hanna's four infinitude conjectures on first negative coefficients",
+      "toolchain": null,
+      "version": 2,
+      "work": "h3958-negcoef"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:h3958-negcoef:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S3/Analytic/AlgebraicSeries/HannaA3958Infinitude.lean"
+      },
+      "lineage": "collected:h3958-negcoef:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "h3958-negcoef",
+      "scope": "in_scope",
+      "statement": "For every integer \\(n\\ge2\\),\n\\[\n M_n>\\frac{n^2-1}{2\\log n}-n,\n \\qquad\n \\liminf_{n\\to\\infty}\\frac{M_n\\log n}{n^2}\\ge\\frac12.\n\\]\nIf \\(a_n=-[x^{M_n}]F_n>0\\), then\n\\[\n \\limsup_{n\\to\\infty}a_n^{1/M_n}\\le4.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hanna's four infinitude conjectures on first negative coefficients",
+      "toolchain": null,
+      "version": 2,
+      "work": "h3958-negcoef"
+    }
+  ]
+}
