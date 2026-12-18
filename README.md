@@ -5,13 +5,15 @@
 We prove the infinitude conjectures of Paul D. Hanna in the COMMENTS fields of OEIS A395835–A395838 (revisions 48, 23, 9 and 13). Each of the four sequences defined from the first negative coefficient has a term at every parameter n ≥ 2. The underlying algebraic series has infinitely many positive and infinitely many negative coefficients. We prove liminf M_n log(n)/n² ≥ 1/2 for the first negative index M_n and limsup a_n^(1/M_n) ≤ 4 for the corresponding magnitude a_n, giving one side of Hanna's growth conjecture.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25311775](https://doi.org/10.5281/zenodo.25311775)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25311774](https://doi.org/10.5281/zenodo.25311774)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [h3958-negcoef](https://mathesis-omega-research.apps.chrono-ai.fun/papers/h3958-negcoef?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Hanna's four infinitude conjectures on first negative coefficients. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/h3958-negcoef?version=2
+Haobo Ma, Wenlin Zhang (2026). Hanna's four infinitude conjectures on first negative coefficients. Mathesis, version 2. https://doi.org/10.5281/zenodo.25311775
 
 ## Statement progress
 
